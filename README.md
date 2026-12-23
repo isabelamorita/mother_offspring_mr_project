@@ -8,7 +8,7 @@ Mendelian randomization analyses examining the relationship between maternal pre
 
 ### `prs_construct/`
 
-Scripts for constructing maternal and child BMI polygenic risk scores (PRS).
+Scripts for constructing maternal BMI polygenic risk score (PRS).
 
 ### `phasing/`
 
